@@ -8,7 +8,7 @@ Link to streamlit app: https://nflpenalties.streamlit.app/
 I am a huge fan of the NFL and it has a ton of publically avaliable data. Also, I was an ice hockey referee for 10 years. So, when I found a dataset containing data on penalty flags in the NFL I saw an opportunity to answer a few questions I've had for a long time. How much do penalties actually affect a sports game? How important is it to avoid getting penalties? Do they give a significant enough disadvantage that usually causes you to lose a game? Or, is the effect small enough that you don't need to worry about penalties? As soon as I saw this dataset all of these question began coming up in my head. The other dataset I chose contains team stats for whole seasons. I figured this would be a good way to compare penalties to other statistics that affect winning. 
 
 
-### What each file is and how to use it -
+### Files -
 
 CMSE_830_Final_Project.ipynb: This is the main jupyter notebook file for the final project. All of the IDA, EDA, Data Processing, Feature Engineering, Machine Learning and streamlit app construction is done in this file. In order to run it properly CMSE_830_Midterm_dataset1.csv and CMSE_830_Midterm_dataset2.csv must be able to be loaded into this file. This file outputs merged_df_imputed.csv, app.py, and several other csv files used for the streamlit app. I used python kernal version 3.12 (ipykernal) to run this code.
 
