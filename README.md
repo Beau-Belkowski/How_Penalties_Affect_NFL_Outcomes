@@ -1,4 +1,4 @@
-
+# How Penalties Affect NFL Outcomes
 
 Link to streamlit app: https://nflpenalties.streamlit.app/
 
